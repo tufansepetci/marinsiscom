@@ -1,0 +1,70 @@
+# Marinsis Marine Electronic Systems × BilCELL — Full Technical & Regional Knowledge Base (TR / EN)
+
+## 1. Corporate Authority & BilCELL Heritage (Since 2000)
+- **Brand Ecosystem:** Marinsis Marine Electronic Systems operates together with **BilCELL** (founded in 2000 in Bodrum, Muğla, Turkey; https://bilcell.com & https://marinsis.com).
+- **Why Marinsis × BilCELL is the largest electronics support network in Bodrum & the Aegean:**
+  - 25+ years of continuous field engineering in Bodrum covering IP security cameras (Axis, Hikvision, Dahua), burglar & fire alarms (Ajax), fiber-optic/enterprise networking (Peplink, Ubiquiti), architectural & marine audio (JL Audio, Rockford Fosgate, Yamaha, Marantz, Denon, DALI), smart home/yacht automation (Control4, Crestron, Naviop), and bridge navigation (Simrad, B&G, Lowrance, Raymarine Axiom, FLIR).
+  - Dedicated Bodrum headquarters at Eskiçeşme Mah. Turgutreis Cad. No:239/F1 (Gümbet Kavşağı), 5 minutes from Milta Bodrum Marina and 20 minutes from Yalıkavak Marina & D-Marin Turgutreis.
+  - Phone: +90 252 316 16 06 | 7/24 WhatsApp Captain/Crew/Concierge Desk: +90 544 326 16 06 | Email: info@marinsis.com.
+
+## 2. Target Audiences Served (Captains, Owners, Crew, Concierge Agencies)
+- **Yacht Captains & Chief Engineers / ETOs (/kaptan-ve-konsiyerj):** Same-day (2–4h in Bodrum/Yalıkavak/Turgutreis; 24h in Turunç/Didim/Göcek/Marmaris) pier-side troubleshooting for bridge electronics, autopilots, radar, NMEA 2000, Naviop, Crestron/Control4, AV racks, Starlink & FLIR.
+- **Yacht Owners & Family Offices:** Turnkey price-hidden VIP engineering, acoustic upgrades, motorized blinds/curtains, hidden Mirror TV, remote bilge/shore-power monitoring (Ajax + Victron).
+- **Yacht Concierge, Support & Charter Agencies:** Priority B2B white-glove dispatch on turnaround days in Yalıkavak Marina, Bodrum, Turunç, Göcek, Marmaris & Didim with bilingual (TR/EN) technical reports and corporate SLA.
+- **Deckhands, Bosuns & Yacht Crew (Miçolar & Yat Çalışanları):** Instant WhatsApp photo/video fault triage and direct dockside delivery/replacement of corroded deck speakers, amplifiers, Wi-Fi access points, sensors, and cables.
+
+## 3. Priority Marina Fleet & Audio Analysis
+### Yalıkavak Marina (Bodrum) — /marinalar/yalikavak-marina
+- **Response Time:** 2–4 hours same-day mobile engineering team.
+- **Common Yacht Brands:** Ferretti Yachts, Azimut, Sanlorenzo, Riva, Pershing, Sunseeker, Princess, Custom Line, Feadship & 40m–140m megayachts.
+- **Typical Audio & AV Systems:** JL Audio M6/MVi DSP, Rockford Fosgate M2, Sonance & DALI architectural speakers, Marantz/Denon AV receivers, Crestron & Control4 multi-zone automation.
+- **Flagship Reference:** M/Y JOY (70m Feadship Megayacht — Audio & Automation).
+
+### Milta Bodrum Marina — /marinalar/milta-bodrum-marina
+- **Response Time:** 1–2 hours (5 min from Marinsis × BilCELL HQ).
+- **Common Yacht Brands:** Beneteau, Dufour, Ferretti, Azimut, Lagoon Catamarans, Jeanneau, Bavaria, Hanse, Bodrum Gulets.
+- **Typical Audio & AV Systems:** Fusion Apollo/RA770, JL Audio M6/M3, Rockford Fosgate Element Ready, Yamaha MusicCast, Control4.
+
+### Turunç Marina & Turunç Bay (Marmaris) — /marinalar/turunc-marina-marmaris
+- **Response Time:** Within 24 hours via Aegean mobile engineering team.
+- **Common Yacht Brands:** Dufour Yachts, Beneteau, Lagoon Catamarans, Bavaria, Jeanneau, Hanse, Ferretti, Azimut, Sunseeker, and charter gulets.
+- **Typical Audio & AV Systems:** Fusion Apollo/RA70N OEM systems upgraded to JL Audio M6/M3, Rockford Fosgate M2, Yamaha MusicCast, plus Starlink Maritime, B&G/Raymarine Axiom, and Ajax 4G marine alarms.
+
+### Other Active Aegean & Turkey Marinas
+- D-Marin Turgutreis (/marinalar/d-marin-turgutreis)
+- Ağanlar Yachts & Bodrum Shipyards (/marinalar/aganlar-yachts-bodrum) — Ref: Almasarrah 44m Royal Yacht
+- D-Marin Didim (/marinalar/d-marin-didim) — Ref: M/Y Aresya (Azimut 100 Grande Large)
+- Port İasos & Güllük Egesu Marina (/marinalar/port-iasos-gulluk)
+- D-Marin Göcek & Marintürk Göcek (/marinalar/d-marin-gocek)
+- Netsel Marmaris Marina (/marinalar/netsel-marmaris-marina)
+- Marmaris Yat Marina & Albatros (/marinalar/marmaris-yat-marina)
+- Ece Saray Fethiye Marina (/marinalar/ece-saray-fethiye-marina)
+- Setur Kuşadası, IC Çeşme & Port Alaçatı, Teos Marina Sığacık, İstanbul Kalamış/Ataköy/Tuzla, Setur Antalya & Kemer, Kaş & Finike, Ayvalık.
+
+## 4. Yacht Brand OEM Audio & Electronics Matrix (18 Builders — /yat-markalari)
+1. **Ferretti Yachts (/yat-markalari/ferretti-yachts):** OEM Naviop Loop, Simrad Glass Bridge, Fusion/JL Audio/Sonance/Videoworks -> Upgrades: JL Audio M6/MVi, Rockford Fosgate M2, Marantz/Denon + DALI, Control4/Crestron, FLIR M364C, Starlink.
+2. **Beneteau (/yat-markalari/beneteau):** Oceanis, First, Swift Trawler, Gran Turismo, Antares. OEM B&G/Raymarine/Simrad, Fusion RA70N/Apollo -> Upgrades: B&G Zeus³S/H5000, JL Audio, Rockford Fosgate, Ajax 4G alarm, Victron, Starlink.
+3. **Dufour Yachts (/yat-markalari/dufour-yachts):** Dufour 37, 41, 44, 470, 530, 56, 61. OEM Raymarine Axiom/B&G, Fusion -> Upgrades: 3-zone cockpit/stern/saloon JL Audio or Rockford Fosgate audio, Axiom/B&G radar & autopilot, Ajax alarm, Starlink.
+4. **Azimut Yachts (/yat-markalari/azimut-yachts):** Fly, S, Magellano, Grande. Active ref: M/Y Aresya (Azimut 100 Grande Large @ D-Marin Didim) with JL Audio, Denon, Control4, TV & Wi-Fi.
+5. **Sunseeker (/yat-markalari/sunseeker):** Predator, Manhattan, Yacht. OEM Simrad, CZone, Sonance/Fusion -> Upgrades: JL Audio M6, Marantz/DALI, Control4/Crestron, FLIR, Axis.
+6. **Princess Yachts (/yat-markalari/princess-yachts):** V, F, Y, X Class. OEM Raymarine/Garmin, Naim/Fusion -> Upgrades: Control4 sync with Naim, JL Audio/Yamaha deck audio, FLIR, Starlink.
+7. **Riva Yachts (/yat-markalari/riva-yachts):** OEM Simrad/Naviop, hidden JL Audio/Sonance -> Upgrades: DALI Phantom architectural audio, Crestron/Control4, low-profile Starlink.
+8. **Pershing Yachts (/yat-markalari/pershing-yachts):** High-speed 40+ knot yachts. Upgrades: High-SPL Rockford Fosgate M2 / JL Audio M6, gyro-stabilized FLIR M364C, Flat High Performance Starlink.
+9. **Sanlorenzo (/yat-markalari/sanlorenzo):** SL, SX, SD, SP. Crestron CP4N/TSW, beach club JL Audio, Axis 316L CCTV, Starlink/Peplink.
+10. **Custom Line (/yat-markalari/custom-line):** Navetta 30–42 & Planing. Multi-deck Crestron/Control4, Peplink 5G + Starlink guest/crew VLANs, Axis CCTV.
+11. **Lagoon Catamarans (/yat-markalari/lagoon-catamarans):** Lagoon 40 to Seventy 7. 4-zone cockpit/flybridge/foredeck/saloon JL Audio or Rockford Fosgate, B&G Zeus³S, Victron Cerbo GX, Starlink, docking cameras.
+12. **Jeanneau (/yat-markalari/jeanneau):** Sun Odyssey, Jeanneau Yachts, Merry Fisher, Cap Camarat. Raymarine/B&G, Rockford Fosgate/JL Audio, Ajax alarm.
+13. **Prestige Yachts (/yat-markalari/prestige-yachts):** 460–690, F/X/M-Line. Raymarine Axiom + Ship Control, FLIR, Control4, JL Audio.
+14. **Bavaria Yachts (/yat-markalari/bavaria-yachts):** Cruiser, C/S/SR/R-Line. B&G/Simrad, Fusion -> JL Audio/Rockford, Ajax alarm, Victron.
+15. **Hanse Yachts (/yat-markalari/hanse-yachts):** 410–675. Factory B&G partner + CZone -> B&G calibration, JL Audio, Starlink.
+16. **Absolute Yachts (/yat-markalari/absolute-yachts):** Navetta & Fly. Multi-zone JL Audio/Yamaha/DALI, Control4, FLIR, Starlink.
+17. **Feadship & Megayachts (/yat-markalari/feadship-superyat):** Active ref M/Y JOY (70m Feadship). ETO/AV support, Crestron/Control4, Axis 316L, Starlink + Peplink.
+18. **Bodrum Gulet & Custom Yachts (/yat-markalari/bodrum-gulet-custom):** Active refs Almasarrah 44m (Ağanlar Yachts), M/Y Primero 34m (Leopard), S/Y Ashleyrose 110 (33m Notika), Dağlarca Gulet.
+
+## 5. Verified Flagship Reference Projects (/projelerimiz)
+- **M/Y JOY (70m Feadship Megayacht):** Audio & Automation — /projelerimiz/my-joy-70m-feadship-superyat
+- **Almasarrah (44m Royal Yacht — Ağanlar Yachts Bodrum):** Audio, Alarm, Camera, Fire & Automation — /projelerimiz/almasarrah-44m-aganlar-yachts-bodrum
+- **M/Y Primero (34.11m Leopard Superyacht):** Camera, Alarm, Fire, Curtain & Blind Automation, TV, Audio & Electronics — /projelerimiz/my-primero-34m-leopard-superyat
+- **M/Y Aresya (Azimut 100 Grande Large — D-Marin Didim):** JL Audio & Denon Audio, Control4 Automation, TV & Wi-Fi — /projelerimiz/my-aresya-azimut-100-grande-large
+- **S/Y Ashleyrose 110 (33m Notika Superyacht):** Rockford Fosgate Audio, Control4 Automation, Camera, Data & TV — /projelerimiz/sy-ashleyrose-110-33m-superyat
+- **Dağlarca Gulet (Bodrum):** Hidden Mirror TV, Multimedia, Audio, Data, Automation, Camera & Fire — /projelerimiz/daglarca-gulet-teknesi-bodrum

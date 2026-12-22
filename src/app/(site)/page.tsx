@@ -473,6 +473,72 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* 7. Yacht Brands, Priority Marinas & Captain/Concierge Network (Marinsis x BilCELL) */}
+      <section className="pb-16 lg:pb-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="rounded-3xl border border-slate-200/85 bg-white p-7 sm:p-10 shadow-sm space-y-6">
+            <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+              <div className="max-w-2xl">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-[var(--brand-primary)]">
+                  MARİNSİS × BİLCELL · 2000&apos;DEN BERİ EGE DESTEK AĞI
+                </span>
+                <h2 className="mt-1.5 text-2xl sm:text-3xl font-extrabold text-slate-900">
+                  Yat Markaları, Kaptanlar &amp; Konsiyerj Firmaları İçin Özel Çözümler
+                </h2>
+                <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Yalıkavak Marina, Milta Bodrum Marina, Turunç Marina, Didim, Göcek ve Marmaris&apos;te
+                  Ferretti, Beneteau, Dufour, Azimut, Sunseeker, Princess ve Lagoon teknelerinin OEM ses
+                  sistemleri, otomasyon ve seyir elektroniğinde yat sahipleri, kaptanlar, miçolar ve
+                  konsiyerj firmalarına 7/24 teknik destek sağlıyoruz.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2.5 shrink-0">
+                <Link
+                  href="/yat-markalari"
+                  className="vip-pill-btn btn-shine bg-[var(--brand-dark)] px-5 py-2.5 text-xs font-bold text-white"
+                >
+                  18 Yat Markası Analizi
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+                <Link
+                  href="/kaptan-ve-konsiyerj"
+                  className="vip-pill-btn bg-[var(--brand-primary)] px-5 py-2.5 text-xs font-bold text-white"
+                >
+                  Kaptan &amp; Konsiyerj Destek
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-2 border-t border-slate-100 pt-5">
+              {[
+                { label: "Ferretti Yachts", href: "/yat-markalari/ferretti-yachts" },
+                { label: "Beneteau", href: "/yat-markalari/beneteau" },
+                { label: "Dufour Yachts", href: "/yat-markalari/dufour-yachts" },
+                { label: "Azimut Yachts", href: "/yat-markalari/azimut-yachts" },
+                { label: "Sunseeker", href: "/yat-markalari/sunseeker" },
+                { label: "Princess Yachts", href: "/yat-markalari/princess-yachts" },
+                { label: "Riva & Pershing", href: "/yat-markalari/riva-yachts" },
+                { label: "Sanlorenzo", href: "/yat-markalari/sanlorenzo" },
+                { label: "Lagoon Katamaran", href: "/yat-markalari/lagoon-catamarans" },
+                { label: "Yalıkavak Marina", href: "/marinalar/yalikavak-marina" },
+                { label: "Milta Bodrum Marina", href: "/marinalar/milta-bodrum-marina" },
+                { label: "Turunç Marina", href: "/marinalar/turunc-marina-marmaris" },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-xs font-bold text-slate-700 hover:border-[var(--brand-primary)] hover:bg-red-50/40 hover:text-[var(--brand-primary)] transition"
+                >
+                  <Anchor className="h-3 w-3 text-[var(--brand-primary)]" />
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

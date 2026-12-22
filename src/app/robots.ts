@@ -10,11 +10,33 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin", "/api/"],
       },
       {
-        userAgent: ["GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Google-Extended"],
+        userAgent: [
+          "Googlebot",
+          "Bingbot",
+          "Yandex",
+          "YandexBot",
+          "DuckDuckBot",
+          "Applebot",
+        ],
+        allow: "/",
+        disallow: ["/admin", "/api/"],
+      },
+      {
+        userAgent: [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "Google-Extended",
+          "PerplexityBot",
+          "ClaudeBot",
+          "anthropic-ai",
+          "Amazonbot",
+        ],
         allow: "/",
         disallow: ["/admin", "/api/"],
       },
     ],
+    host: baseUrl,
     sitemap: `${baseUrl}/sitemap.xml`,
   };
 }

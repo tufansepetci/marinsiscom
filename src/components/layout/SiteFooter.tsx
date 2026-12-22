@@ -245,7 +245,7 @@ export function SiteFooter({
             <ul className="space-y-2 text-xs text-white/65">
               <li>
                 <Link href="/urunler" className="hover:text-white transition">
-                  Tüm Ürünler (77)
+                  Tüm Ürünler (115+)
                 </Link>
               </li>
               <li>
@@ -295,6 +295,16 @@ export function SiteFooter({
               <li>
                 <Link href="/teklif-al" className="hover:text-white transition">
                   Teklif Sihirbazı
+                </Link>
+              </li>
+              <li>
+                <Link href="/yat-markalari" className="hover:text-white transition">
+                  Yat Markaları (18)
+                </Link>
+              </li>
+              <li>
+                <Link href="/kaptan-ve-konsiyerj" className="hover:text-white transition">
+                  Kaptan &amp; Konsiyerj
                 </Link>
               </li>
               <li>
@@ -362,10 +372,11 @@ export function SiteFooter({
               { label: "D-Marin Didim", href: "/marinalar/d-marin-didim" },
               { label: "Güllük & Port İasos", href: "/marinalar/port-iasos-gulluk" },
               { label: "D-Marin Göcek", href: "/marinalar/d-marin-gocek" },
+              { label: "Turunç Marina", href: "/marinalar/turunc-marina-marmaris" },
               { label: "Netsel Marmaris", href: "/marinalar/netsel-marmaris-marina" },
               { label: "Fethiye Ece Saray", href: "/marinalar/ece-saray-fethiye-marina" },
               { label: "Çeşme & Kuşadası", href: "/marinalar/ic-cesme-marina" },
-              { label: "Tüm 17 Marina →", href: "/marinalar" },
+              { label: "Tüm 18 Marina →", href: "/marinalar" },
             ].map((m) => (
               <Link
                 key={m.href}
@@ -373,6 +384,36 @@ export function SiteFooter({
                 className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-white/75 hover:border-[var(--brand-primary)] hover:text-white transition"
               >
                 {m.label}
+              </Link>
+            ))}
+          </div>
+
+          <div className="text-[11px] font-extrabold uppercase tracking-widest text-white/55 mt-5 mb-2.5">
+            Yat Markaları Ses &amp; Elektronik Rehberleri (Marinsis × BilCELL)
+          </div>
+          <div className="flex flex-wrap gap-2 text-[11px]">
+            {[
+              { label: "Ferretti Yachts", href: "/yat-markalari/ferretti-yachts" },
+              { label: "Beneteau", href: "/yat-markalari/beneteau" },
+              { label: "Dufour Yachts", href: "/yat-markalari/dufour-yachts" },
+              { label: "Azimut Yachts", href: "/yat-markalari/azimut-yachts" },
+              { label: "Sunseeker", href: "/yat-markalari/sunseeker" },
+              { label: "Princess", href: "/yat-markalari/princess-yachts" },
+              { label: "Riva", href: "/yat-markalari/riva-yachts" },
+              { label: "Pershing", href: "/yat-markalari/pershing-yachts" },
+              { label: "Sanlorenzo", href: "/yat-markalari/sanlorenzo" },
+              { label: "Lagoon Katamaran", href: "/yat-markalari/lagoon-catamarans" },
+              { label: "Jeanneau", href: "/yat-markalari/jeanneau" },
+              { label: "Bavaria", href: "/yat-markalari/bavaria-yachts" },
+              { label: "Kaptan & Konsiyerj →", href: "/kaptan-ve-konsiyerj" },
+              { label: "Tüm 18 Marka →", href: "/yat-markalari" },
+            ].map((yb) => (
+              <Link
+                key={yb.href}
+                href={yb.href}
+                className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-white/75 hover:border-[var(--brand-accent)] hover:text-white transition"
+              >
+                {yb.label}
               </Link>
             ))}
           </div>

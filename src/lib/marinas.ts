@@ -9,6 +9,8 @@ export interface MarinaInfo {
   maxLength: string;
   summary: string;
   localHighlights: string[];
+  commonYachtBrands: string[];
+  typicalAudioSystems: string[];
   nearbyReference?: { title: string; slug: string };
 }
 
@@ -42,6 +44,24 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Rockford Fosgate, JL Audio, Yamaha, Marantz, Control4 & Crestron uzmanlığı",
       "FLIR termal kamera, Axis IP güvenlik ve Starlink Maritime kurulumu",
     ],
+    commonYachtBrands: [
+      "ferretti-yachts",
+      "azimut-yachts",
+      "sanlorenzo",
+      "riva-yachts",
+      "pershing-yachts",
+      "sunseeker",
+      "princess-yachts",
+      "custom-line",
+      "feadship-superyat",
+    ],
+    typicalAudioSystems: [
+      "JL Audio M6 / MVi DSP",
+      "Rockford Fosgate M2",
+      "Sonance & DALI Mimari",
+      "Marantz / Denon AV",
+      "Crestron & Control4 Multi-Zone",
+    ],
     nearbyReference: {
       title: "M/Y JOY (70m Feadship Megayat)",
       slug: "my-joy-70m-feadship-superyat",
@@ -62,6 +82,23 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Marinsis Eskiçeşme merkez ofisine 5 dakika mesafe",
       "Acil seyir, otopilot, radar ve VHF/AIS arıza müdahalesi",
       "Gulet, yelkenli ve motoryatlar için hızlı sezon hazırlığı",
+    ],
+    commonYachtBrands: [
+      "beneteau",
+      "dufour-yachts",
+      "ferretti-yachts",
+      "azimut-yachts",
+      "lagoon-catamarans",
+      "jeanneau",
+      "bavaria-yachts",
+      "bodrum-gulet-custom",
+    ],
+    typicalAudioSystems: [
+      "Fusion Apollo / RA770",
+      "JL Audio M6 / M3",
+      "Rockford Fosgate Element Ready",
+      "Yamaha MusicCast",
+      "Control4 Kabin AV",
     ],
     nearbyReference: {
       title: "Dağlarca Gulet Teknesi — Bodrum",
@@ -84,6 +121,23 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Kışlama döneminde kapsamlı Control4 & Crestron refit projeleri",
       "Ajax tekne alarmı, sintine sensörü ve Axis IP kamera kurulumu",
     ],
+    commonYachtBrands: [
+      "beneteau",
+      "ferretti-yachts",
+      "dufour-yachts",
+      "sunseeker",
+      "princess-yachts",
+      "lagoon-catamarans",
+      "jeanneau",
+      "bavaria-yachts",
+    ],
+    typicalAudioSystems: [
+      "JL Audio M6",
+      "Rockford Fosgate M2",
+      "Fusion Apollo",
+      "Denon / Marantz",
+      "Control4 Otomasyon",
+    ],
   },
   {
     slug: "aganlar-yachts-bodrum",
@@ -100,6 +154,20 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "44m Almasarrah kraliyet yatı refit referansımız Ağanlar Yachts'ta tamamlandı",
       "Yeni inşa ve refit teknelerde sıfırdan kablolama & NMEA 2000 mimarisi",
       "Yangın algılama, kamera, alarm, perde/panjur ve ses entegrasyonu",
+    ],
+    commonYachtBrands: [
+      "bodrum-gulet-custom",
+      "feadship-superyat",
+      "custom-line",
+      "ferretti-yachts",
+      "azimut-yachts",
+    ],
+    typicalAudioSystems: [
+      "Rockford Fosgate M2",
+      "JL Audio M6 / MVi",
+      "Marantz & DALI Hi-Fi",
+      "Yamaha AVENTAGE",
+      "Control4 & Crestron",
     ],
     nearbyReference: {
       title: "Almasarrah (44m Kraliyet Yatı) — Ağanlar Yachts Bodrum",
@@ -124,6 +192,21 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Büyük çekek sahasında süperyat refit, radar ve transducer montajı",
       "Starlink Maritime, Peplink 5G ve Control4 akıllı yat çözümleri",
     ],
+    commonYachtBrands: [
+      "azimut-yachts",
+      "ferretti-yachts",
+      "prestige-yachts",
+      "absolute-yachts",
+      "beneteau",
+      "feadship-superyat",
+    ],
+    typicalAudioSystems: [
+      "JL Audio M6",
+      "Denon AVR-X",
+      "Control4 Multi-Zone",
+      "Rockford Fosgate",
+      "Yamaha MusicCast",
+    ],
     nearbyReference: {
       title: "M/Y Aresya (Azimut 100 Grande Large) — Didim D-Marin",
       slug: "my-aresya-azimut-100-grande-large",
@@ -145,6 +228,18 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Balık bulucu, 3D sonar, chartplotter ve otopilot kurulumu",
       "Uzaktan izlenebilir Ajax tekne alarmı ve Axis/Hikvision kameralar",
     ],
+    commonYachtBrands: [
+      "beneteau",
+      "jeanneau",
+      "dufour-yachts",
+      "bavaria-yachts",
+      "bodrum-gulet-custom",
+    ],
+    typicalAudioSystems: [
+      "Fusion Apollo",
+      "Rockford Fosgate M1/M2",
+      "JL Audio M3/M6",
+    ],
   },
 
   // Göcek, Marmaris & Fethiye
@@ -164,6 +259,59 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Yelkenliler için B&G Zeus³S, H5000 ve otopilot kalibrasyonu",
       "Motoryatlar için Rockford Fosgate, JL Audio, Yamaha ve Marantz AV",
     ],
+    commonYachtBrands: [
+      "ferretti-yachts",
+      "azimut-yachts",
+      "sunseeker",
+      "princess-yachts",
+      "sanlorenzo",
+      "lagoon-catamarans",
+      "beneteau",
+      "dufour-yachts",
+    ],
+    typicalAudioSystems: [
+      "JL Audio M6 / MVi",
+      "Rockford Fosgate M2",
+      "Fusion Apollo",
+      "Marantz / DALI",
+      "Control4 & Crestron",
+    ],
+  },
+  {
+    slug: "turunc-marina-marmaris",
+    name: "Turunç Marina & Turunç Koyu (Marmaris)",
+    shortName: "Turunç Marina",
+    city: "Turunç, Marmaris / Muğla",
+    regionGroup: "Göcek, Marmaris & Fethiye",
+    serviceTier: "Hızlı Ege Bölge Servisi",
+    responseTime: "24 Saat İçinde Mobil Mühendislik Ekibi",
+    maxLength: "55m+ Yat, Yelkenli & Charter Filosu",
+    summary:
+      "Marmaris Yarımadası'nın seçkin bağlama noktası Turunç Marina ve Turunç Koyu'nda demirleyen Dufour, Beneteau, Jeanneau, Bavaria, Lagoon katamaranlar ile Ferretti, Azimut ve Sunseeker motoryatlara Marinsis × BilCELL mobil ekibimizle yerinde ses sistemi, seyir elektroniği, Starlink, kamera ve alarm servisi sunuyoruz.",
+    localHighlights: [
+      "Turunç Marina & Turunç Koyu'nda yelkenli, katamaran ve motoryatlara yerinde teknik servis",
+      "Dufour, Beneteau, Lagoon, Bavaria & Ferretti OEM Fusion/JL Audio/Rockford ses yükseltmeleri",
+      "Kaptan, mürettebat ve yat konsiyerj firmalarına 7/24 acil elektronik & yedek parça sevkiyatı",
+    ],
+    commonYachtBrands: [
+      "dufour-yachts",
+      "beneteau",
+      "lagoon-catamarans",
+      "bavaria-yachts",
+      "jeanneau",
+      "hanse-yachts",
+      "ferretti-yachts",
+      "azimut-yachts",
+      "sunseeker",
+      "bodrum-gulet-custom",
+    ],
+    typicalAudioSystems: [
+      "Fusion Apollo / RA70N",
+      "JL Audio M6 / M3",
+      "Rockford Fosgate Element Ready",
+      "Yamaha MusicCast",
+      "Control4 Yat Otomasyonu",
+    ],
   },
   {
     slug: "netsel-marmaris-marina",
@@ -180,6 +328,21 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "FLIR M364C / M232 termal gece görüş ve Raymarine Axiom kurulumu",
       "Marmaris sezonu öncesi kapsamlı elektronik bakım ve arıza giderme",
       "Yabancı bayraklı charter yatlara çok dilli teknik dokümantasyon",
+    ],
+    commonYachtBrands: [
+      "beneteau",
+      "dufour-yachts",
+      "bavaria-yachts",
+      "lagoon-catamarans",
+      "azimut-yachts",
+      "ferretti-yachts",
+      "hanse-yachts",
+    ],
+    typicalAudioSystems: [
+      "Fusion Apollo",
+      "JL Audio M6",
+      "Rockford Fosgate",
+      "Marantz / Denon",
     ],
   },
   {
@@ -198,6 +361,19 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Victron Energy enerji/akü izleme ve NMEA 2000 ağ yenileme",
       "Ajax kablosuz alarm ve sintine güvenlik sistemleri",
     ],
+    commonYachtBrands: [
+      "beneteau",
+      "dufour-yachts",
+      "bavaria-yachts",
+      "lagoon-catamarans",
+      "jeanneau",
+      "hanse-yachts",
+    ],
+    typicalAudioSystems: [
+      "Fusion Apollo",
+      "JL Audio M3/M6",
+      "Rockford Fosgate",
+    ],
   },
   {
     slug: "ece-saray-fethiye-marina",
@@ -214,6 +390,19 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Fethiye–Göcek hattında yerinde keşif ve montaj ekibi",
       "Gulet ve motoryatlar için gizli TV, JL Audio ve DALI ses çözümleri",
       "Simrad, B&G ve Raymarine Axiom yetkili kurulum desteği",
+    ],
+    commonYachtBrands: [
+      "dufour-yachts",
+      "beneteau",
+      "lagoon-catamarans",
+      "bavaria-yachts",
+      "bodrum-gulet-custom",
+    ],
+    typicalAudioSystems: [
+      "JL Audio M6",
+      "Fusion Apollo",
+      "DALI & Yamaha",
+      "Rockford Fosgate",
     ],
   },
 
@@ -233,6 +422,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Didim–Kuşadası aksında düzenli servis rotası",
       "Tüm büyük marine ses ve seyir markalarında orijinal tedarik",
     ],
+    commonYachtBrands: ["beneteau", "jeanneau", "bavaria-yachts", "dufour-yachts", "azimut-yachts"],
+    typicalAudioSystems: ["Fusion Apollo", "JL Audio", "Rockford Fosgate"],
   },
   {
     slug: "ic-cesme-marina",
@@ -249,6 +440,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Çeşme ve Alaçatı yaz sezonu öncesi yerinde keşif ve montaj",
       "Yüksek rüzgarlı Kuzey Ege koşullarına özel IP67 marine ekipman",
     ],
+    commonYachtBrands: ["ferretti-yachts", "azimut-yachts", "sunseeker", "princess-yachts", "beneteau", "prestige-yachts"],
+    typicalAudioSystems: ["Rockford Fosgate M2", "JL Audio M6", "Yamaha MusicCast", "Control4"],
   },
   {
     slug: "teos-marina-sigacik",
@@ -265,6 +458,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Yelkenli tekneler için rüzgar sensörü, otopilot ve harita güncelleme",
       "Kışlayan teknelere uzaktan izlenebilir Ajax & Axis güvenlik",
     ],
+    commonYachtBrands: ["beneteau", "dufour-yachts", "bavaria-yachts", "hanse-yachts", "jeanneau"],
+    typicalAudioSystems: ["Fusion Apollo", "JL Audio M3/M6", "Rockford Fosgate"],
   },
 
   // Türkiye Geneli Proje & Refit Ağı
@@ -283,6 +478,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Tuzla tersanelerinde yeni inşa süperyat elektronik projelendirme",
       "Bodrum & Ege sezonuna inen tekneler için kesintisiz garanti devamlılığı",
     ],
+    commonYachtBrands: ["ferretti-yachts", "azimut-yachts", "sunseeker", "princess-yachts", "sanlorenzo", "feadship-superyat"],
+    typicalAudioSystems: ["JL Audio M6", "Crestron & Control4", "Marantz / DALI", "Rockford Fosgate"],
   },
   {
     slug: "setur-antalya-marina",
@@ -299,6 +496,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
       "Antalya Serbest Bölge yeni inşa süperyatlara özel mühendislik ekibi",
       "Crestron, Control4, Marantz, DALI, FLIR ve Raymarine Axiom entegrasyonu",
     ],
+    commonYachtBrands: ["feadship-superyat", "bodrum-gulet-custom", "sanlorenzo", "custom-line", "ferretti-yachts"],
+    typicalAudioSystems: ["Crestron & Control4", "Marantz & DALI", "JL Audio M6", "Rockford Fosgate"],
   },
   {
     slug: "setur-kas-marina",
@@ -314,6 +513,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
     localHighlights: [
       "Açık deniz geçişleri için Starlink, radar ve AIS/VHF çözümleri",
     ],
+    commonYachtBrands: ["beneteau", "dufour-yachts", "lagoon-catamarans", "bavaria-yachts", "jeanneau"],
+    typicalAudioSystems: ["Fusion Apollo", "JL Audio", "Rockford Fosgate"],
   },
   {
     slug: "setur-ayvalik-marina",
@@ -329,6 +530,8 @@ export const TURKEY_MARINAS: MarinaInfo[] = [
     localHighlights: [
       "Simrad, B&G, Lowrance ve Raymarine Axiom kurulum desteği",
     ],
+    commonYachtBrands: ["beneteau", "jeanneau", "bavaria-yachts", "dufour-yachts"],
+    typicalAudioSystems: ["Fusion Apollo", "Rockford Fosgate", "JL Audio"],
   },
 ];
 

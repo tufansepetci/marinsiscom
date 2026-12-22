@@ -127,11 +127,11 @@ export function MarinasHubClient({
             <span className="font-bold text-white/55">Popüler Aramalar:</span>
             {[
               { label: "Yalıkavak Marina Ses Sistemi", href: "/marinalar/yalikavak-marina/ses-sistemi-montaji" },
-              { label: "Yalıkavak Yamaha Servisi", href: "/marinalar/yalikavak-marina/yamaha-ses-ve-av-servisi" },
-              { label: "D-Marin Didim Control4 Otomasyon", href: "/marinalar/d-marin-didim/control4-crestron-yat-otomasyonu" },
+              { label: "Milta Bodrum Marina Servisi", href: "/marinalar/milta-bodrum-marina" },
+              { label: "Turunç Marina Ses & Elektronik", href: "/marinalar/turunc-marina-marmaris/ses-sistemi-montaji" },
+              { label: "D-Marin Didim Control4", href: "/marinalar/d-marin-didim/control4-crestron-yat-otomasyonu" },
               { label: "Göcek Starlink & İnternet", href: "/marinalar/d-marin-gocek/starlink-ve-deniz-interneti" },
-              { label: "Güllük Balık Bulucu & Seyir", href: "/marinalar/port-iasos-gulluk/seyir-radar-ve-chartplotter" },
-              { label: "Marmaris FLIR & Axis Kamera", href: "/marinalar/netsel-marmaris-marina/kamera-ve-flir-termal-sistemleri" },
+              { label: "Ferretti · Beneteau · Dufour Analizi →", href: "/yat-markalari" },
             ].map((sc) => (
               <Link
                 key={sc.href}
@@ -214,6 +214,14 @@ export function MarinasHubClient({
                   <span>{m.maxLength}</span>
                 </div>
               </div>
+
+              {/* Typical Audio Systems & Services inside Card */}
+              {m.typicalAudioSystems?.length ? (
+                <div className="mt-3 text-[10px] font-semibold text-slate-500">
+                  <span className="font-bold text-slate-700">Sık Ses &amp; AV:</span>{" "}
+                  {m.typicalAudioSystems.slice(0, 3).join(" · ")}
+                </div>
+              ) : null}
 
               {/* Quick Service Links inside Card */}
               <div className="mt-4 flex flex-wrap gap-1.5 border-t border-slate-100 pt-4">

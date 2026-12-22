@@ -422,39 +422,60 @@ export function SiteHeader({
                 {/* Left / Center Columns */}
                 <div className="col-span-8">
                   {activeMega === "services" ? (
-                    <div className="grid grid-cols-2 gap-4">
-                      {pillarGroups.map(([pillar, items]) => (
-                        <div
-                          key={pillar}
-                          className="rounded-2xl border border-slate-100 bg-slate-50/70 p-3.5"
-                        >
-                          <div className="mb-2 flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[var(--brand-primary)]">
-                            <Compass className="h-3.5 w-3.5" />
-                            <span>{pillar}</span>
+                    <div className="space-y-4">
+                      <div className="grid grid-cols-2 gap-4">
+                        {pillarGroups.map(([pillar, items]) => (
+                          <div
+                            key={pillar}
+                            className="rounded-2xl border border-slate-100 bg-slate-50/70 p-3.5"
+                          >
+                            <div className="mb-2 flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[var(--brand-primary)]">
+                              <Compass className="h-3.5 w-3.5" />
+                              <span>{pillar}</span>
+                            </div>
+                            <div className="space-y-1">
+                              {items.map((srv) => (
+                                <Link
+                                  key={srv.id}
+                                  href={`/hizmetlerimiz/${srv.slug}`}
+                                  onMouseEnter={() =>
+                                    setPreviewItem({
+                                      title: srv.title,
+                                      badge: srv.pillarTitle,
+                                      subtitle: srv.shortDescription,
+                                      image: srv.coverImage,
+                                      href: `/hizmetlerimiz/${srv.slug}`,
+                                    })
+                                  }
+                                  className="flex items-center justify-between rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-white hover:text-[var(--brand-primary)] hover:shadow-sm transition"
+                                >
+                                  <span className="truncate">{srv.title}</span>
+                                  <ArrowRight className="h-3 w-3 shrink-0 opacity-50" />
+                                </Link>
+                              ))}
+                            </div>
                           </div>
-                          <div className="space-y-1">
-                            {items.map((srv) => (
-                              <Link
-                                key={srv.id}
-                                href={`/hizmetlerimiz/${srv.slug}`}
-                                onMouseEnter={() =>
-                                  setPreviewItem({
-                                    title: srv.title,
-                                    badge: srv.pillarTitle,
-                                    subtitle: srv.shortDescription,
-                                    image: srv.coverImage,
-                                    href: `/hizmetlerimiz/${srv.slug}`,
-                                  })
-                                }
-                                className="flex items-center justify-between rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-white hover:text-[var(--brand-primary)] hover:shadow-sm transition"
-                              >
-                                <span className="truncate">{srv.title}</span>
-                                <ArrowRight className="h-3 w-3 shrink-0 opacity-50" />
-                              </Link>
-                            ))}
-                          </div>
+                        ))}
+                      </div>
+                      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-200/80 bg-slate-900 px-4 py-2.5 text-white">
+                        <span className="text-[11px] font-bold text-white/80">
+                          Marinsis × BilCELL Yat &amp; Marina Uzmanlık Ağları:
+                        </span>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <Link
+                            href="/yat-markalari"
+                            className="rounded-full bg-white/10 px-3 py-1 text-[11px] font-bold text-white hover:bg-[var(--brand-primary)] transition"
+                          >
+                            Yat Markaları &amp; Ses Analizi (18) →
+                          </Link>
+                          <Link
+                            href="/kaptan-ve-konsiyerj"
+                            className="rounded-full bg-[var(--brand-primary)] px-3 py-1 text-[11px] font-bold text-white hover:opacity-90 transition"
+                          >
+                            Kaptan, Mürettebat &amp; Konsiyerj →
+                          </Link>
                         </div>
-                      ))}
+                      </div>
                     </div>
                   ) : (
                     <div>
@@ -762,8 +783,10 @@ export function SiteHeader({
                 <div className="space-y-2">
                   {[
                     { label: "Anasayfa", href: "/" },
-                    { label: "Ege & Türkiye Marinaları (17)", href: "/marinalar" },
-                    { label: "Hakkımızda (25+ Yıl)", href: "/hakkimizda" },
+                    { label: "Ege & Türkiye Marinaları (18)", href: "/marinalar" },
+                    { label: "Yat Markaları & Ses Analizi (18)", href: "/yat-markalari" },
+                    { label: "Kaptan, Mürettebat & Konsiyerj Ağı", href: "/kaptan-ve-konsiyerj" },
+                    { label: "Hakkımızda (25+ Yıl · BilCELL)", href: "/hakkimizda" },
                     { label: "Projelerimiz (6 Amiral Referans)", href: "/projelerimiz" },
                     { label: "2026 Fotoğraf Galerisi", href: "/galeri" },
                     { label: "İletişim & Bodrum Merkez", href: "/iletisim" },

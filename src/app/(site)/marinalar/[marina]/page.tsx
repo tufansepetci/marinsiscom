@@ -20,6 +20,7 @@ import {
   MARINA_SERVICES,
   getMarinaBySlug,
 } from "@/lib/marinas";
+import { getYachtBrandBySlug, type YachtBrandProfile } from "@/lib/yacht-brands";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { ProductCard } from "@/components/catalog/ProductCard";
 
@@ -63,6 +64,9 @@ export default async function MarinaDetailPage({
   ]);
 
   const nearbyMarinas = TURKEY_MARINAS.filter((m) => m.slug !== marina.slug).slice(0, 6);
+  const marinaYachtBrands = (marina.commonYachtBrands || [])
+    .map((slug) => getYachtBrandBySlug(slug))
+    .filter((b): b is YachtBrandProfile => Boolean(b));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -199,6 +203,84 @@ export default async function MarinaDetailPage({
             </div>
           </aside>
         </div>
+
+        {/* Marina Yacht Fleet & Audio Systems Intelligence Block */}
+        {marinaYachtBrands.length > 0 ? (
+          <div className="rounded-3xl border border-slate-200/85 bg-white p-7 sm:p-8 shadow-sm space-y-6">
+            <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+              <div>
+                <span className="text-[11px] font-extrabold uppercase tracking-widest text-[var(--brand-primary)]">
+                  FİLO &amp; SES SİSTEMİ ANALİZİ
+                </span>
+                <h2 className="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900">
+                  {marina.name} Bölgesinde En Sık Servis Verdiğimiz Yat Markaları &amp; Ses Sistemleri
+                </h2>
+              </div>
+              <Link
+                href="/yat-markalari"
+                className="text-xs font-bold text-[var(--brand-primary)] hover:underline shrink-0"
+              >
+                Tüm 18 Yat Markası Analizi →
+              </Link>
+            </div>
+
+            {marina.typicalAudioSystems?.length ? (
+              <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-slate-50 p-4 border border-slate-100">
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-700 mr-1">
+                  Yaygın Ses &amp; AV Altyapıları:
+                </span>
+                {marina.typicalAudioSystems.map((sys) => (
+                  <span
+                    key={sys}
+                    className="rounded-full border border-slate-200 bg-white px-3 py-1 text-[11px] font-bold text-slate-800"
+                  >
+                    {sys}
+                  </span>
+                ))}
+              </div>
+            ) : null}
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {marinaYachtBrands.map((yb) => (
+                <Link
+                  key={yb.slug}
+                  href={`/yat-markalari/${yb.slug}`}
+                  className="group rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 hover:border-[var(--brand-primary)] hover:bg-white hover:shadow-sm transition"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-sm font-extrabold text-slate-900 group-hover:text-[var(--brand-primary)] transition">
+                      {yb.name}
+                    </span>
+                    <span className="rounded-full bg-white border border-slate-200 px-2 py-0.5 text-[10px] font-bold text-slate-600">
+                      {yb.segment}
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-[11px] text-slate-600 line-clamp-2">
+                    OEM: {yb.oemAudioSystems[0]}
+                  </p>
+                  <span className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold text-[var(--brand-primary)]">
+                    Marka &amp; Ses Rehberini İncele
+                    <ArrowRight className="h-3 w-3" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="rounded-2xl bg-slate-900 p-4 sm:p-5 text-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div className="text-xs leading-relaxed text-white/85">
+                <strong className="text-white">Kaptan, Miço veya Yat Konsiyerj Firması mısınız?</strong>{" "}
+                Marinsis × BilCELL 25+ yıllık Bodrum mühendislik gücüyle {marina.shortName} teknelerine 7/24 öncelikli acil elektronik destek sağlıyoruz.
+              </div>
+              <Link
+                href="/kaptan-ve-konsiyerj"
+                className="vip-pill-btn bg-[var(--brand-primary)] px-4 py-2 text-xs font-bold text-white shrink-0"
+              >
+                Kaptan &amp; Konsiyerj Hattı
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </div>
+        ) : null}
 
         {/* All 12 Marina-Specific SEO/GEO Services */}
         <div>
