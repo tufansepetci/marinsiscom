@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local SQLite DB & WP export
+local.db
+local.db-*
+scripts/wp-export.json
+

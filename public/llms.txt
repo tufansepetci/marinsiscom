@@ -1,0 +1,33 @@
+# Marinsis — Marine Electronic Systems (BilCELL / Marinsis, Bodrum, Türkiye)
+
+> 2000 yılından beri Bodrum / Muğla merkezli olarak tüm Ege ve Türkiye marinalarında motoryat, yelkenli, gulet, katamaran ve süperyatlara anahtar teslim deniz elektroniği satışı, projelendirme, montaj ve satış sonrası teknik servis sunan uzman mühendislik firması.
+
+## İletişim & Merkez
+- **Şirket:** Marinsis By BilCELL (Est. 2000)
+- **Adres:** Eskiçeşme Mah. Turgutreis Cad. No:239/F1, Bodrum / Muğla, Türkiye
+- **Telefon / WhatsApp:** +90 252 316 16 06
+- **E-Posta:** info@marinsis.com
+- **Teklif Sihirbazı:** /teklif-al
+- **Ürün Kataloğu (115+ Ekipman):** /urunler
+
+## Uzmanlık Alanları & Yetkili / Entegre Markalar
+- **Seyir, Radar, Otopilot & Sonar:** Simrad, B&G, Lowrance, Raymarine Axiom, Airmar, C-MAP, Actisense, Kongsberg, Raytheon, Hatteland
+- **Marine Ses & Hi-Fi:** Rockford Fosgate (M2/M1/PMX), JL Audio (M6/MVi), Yamaha (MusicCast / AVENTAGE), Marantz (CINEMA / MODEL M4), Denon (AVR-X / HEOS), DALI (PHANTOM WR), Fusion, Focal
+- **Yat Otomasyonu & Perde/Panjur Kontrolü:** Control4 (CORE-5, T4, Halo Touch), Crestron (CP4N, TSW-1070, DM NVX), Naviop
+- **Güvenlik, Termal Kamera, Alarm & Yangın:** FLIR (M364C, M232), Axis Communications (316L Paslanmaz Marine PTZ & Dome), Ajax Systems (Hub 2 Plus 4G Tekne Alarmı, Sintine & Yangın), Dahua, Hikvision
+- **Deniz İnterneti, Uydu & Enerji İzleme:** Starlink Maritime, Peplink (MAX BR2 Pro 5G Dual-WAN), Intellian (TVRO & VSAT), Ubiquiti, Victron Energy (Cerbo GX)
+
+## Amiral Superyat Referans Projelerimiz (/projelerimiz)
+- **M/Y JOY (70m Feadship Megayat):** Ses sistemleri & yat otomasyonu (/projelerimiz/my-joy-70m-feadship-superyat)
+- **Almasarrah (44m Kraliyet Yatı — Ağanlar Yachts Bodrum):** 240 günlük refitte ses, alarm, kamera, yangın ve otomasyon sistemleri (/projelerimiz/almasarrah-44m-aganlar-yachts-bodrum)
+- **M/Y Primero (34.11m Leopard Superyat):** Kamera, alarm, yangın, perde otomasyonu, panjur otomasyonu, TV, ses ve elektronik (/projelerimiz/my-primero-34m-leopard-superyat)
+- **M/Y Aresya (Azimut 100 Grande Large — Didim D-Marin):** JL Audio & Denon ses, Control4 otomasyon, TV ve kablosuz internet (/projelerimiz/my-aresya-azimut-100-grande-large)
+- **S/Y Ashleyrose 110 (33m Notika Teknik Superyat):** Rockford Fosgate ses, Control4 otomasyon, kamera, data ve TV (/projelerimiz/sy-ashleyrose-110-33m-superyat)
+- **Dağlarca Gulet Teknesi (Bodrum — Çağdaş İnşaat):** Gizli TV, multimedya, ses, data, otomasyon, kamera ve yangın (/projelerimiz/daglarca-gulet-teknesi-bodrum)
+
+## Ege & Türkiye Marina Servis Ağı (/marinalar)
+- **Bodrum (Aynı Gün Mobil Servis):** Yalıkavak Marina (/marinalar/yalikavak-marina), Milta Bodrum Marina (/marinalar/milta-bodrum-marina), D-Marin Turgutreis (/marinalar/d-marin-turgutreis), Ağanlar Yachts & Bodrum Tersaneleri (/marinalar/aganlar-yachts-bodrum)
+- **Didim & Güllük:** D-Marin Didim (/marinalar/d-marin-didim), Port İasos & Güllük Egesu Marina (/marinalar/port-iasos-gulluk)
+- **Göcek, Marmaris & Fethiye:** D-Marin Göcek & Marintürk Göcek (/marinalar/d-marin-gocek), Netsel Marmaris Marina (/marinalar/netsel-marmaris-marina), Marmaris Yat Marina & Albatros (/marinalar/marmaris-yat-marina), Ece Saray Marina Fethiye (/marinalar/ece-saray-fethiye-marina)
+- **İzmir, Çeşme & Kuşadası:** Setur Kuşadası (/marinalar/setur-kusadasi-marina), IC Çeşme & Port Alaçatı (/marinalar/ic-cesme-marina), Teos Marina Sığacık (/marinalar/teos-marina-sigacik)
+- **Türkiye Geneli Proje & Refit:** İstanbul Kalamış/Ataköy/Tuzla (/marinalar/setur-kalamis-istanbul), Antalya & Kemer (/marinalar/setur-antalya-marina), Kaş & Finike (/marinalar/setur-kas-marina), Ayvalık (/marinalar/setur-ayvalik-marina)

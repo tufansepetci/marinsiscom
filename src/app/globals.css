@@ -1,26 +1,328 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-primary: #ED2B2E;
+  --brand-accent: #0EA5E9;
+  --brand-dark: #0B111A;
+  --brand-surface: #F7F8FA;
+  --brand-ink: #181B20;
+  --brand-radius: 16px;
+  --topbar-height: 40px;
+  --header-height: 76px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+    background-color: var(--brand-surface);
+    color: var(--brand-ink);
+    font-family: var(--font-jakarta), var(--font-montserrat), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-montserrat), var(--font-jakarta), system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Dead-center pill buttons (NO !important on display) */
+.btn.rounded-pill,
+.vip-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.24s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.vip-pill-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Magnetic Liquid Glider Pill */
+.nav-glider {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--brand-primary) 13%, transparent),
+    color-mix(in srgb, var(--brand-accent) 16%, transparent)
+  );
+  border: 1px solid color-mix(in srgb, var(--brand-primary) 28%, transparent);
+  transition: left 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease;
+}
+
+/* Specular diagonal light-sweep on media and primary buttons */
+.shine-media,
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-media::after,
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-130%) skewX(-18deg);
+  background: linear-gradient(
+    120deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 75%
+  );
+  pointer-events: none;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shine-media:hover::after,
+.btn-shine:hover::after {
+  transform: translateX(130%) skewX(-18deg);
+}
+
+/* Hero Headline Slow VIP Alternating Logo Sweep (Marinsis Red + Sleek Obsidian Black) */
+.hero-headline-sweep {
+  background: linear-gradient(
+    112deg,
+    #ffffff 0%,
+    #ffffff 16%,
+    color-mix(in srgb, var(--brand-primary) 52%, #ffffff) 20%,
+    color-mix(in srgb, var(--brand-primary) 86%, #ffffff) 23%,
+    color-mix(in srgb, var(--brand-primary) 45%, #ffffff) 26%,
+    #ffffff 31%,
+    #ffffff 63%,
+    #c9cfd8 67%,
+    #252932 70.5%,
+    #c9cfd8 74%,
+    #ffffff 79%,
+    #ffffff 100%
+  );
+  background-size: 420% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(0, 0, 0, 0.35));
+  animation: heroSweep 14s ease-in-out infinite;
+}
+
+@keyframes heroSweep {
+  0% {
+    background-position: 100% 0;
+  }
+  18% {
+    background-position: 100% 0;
+  }
+  44% {
+    background-position: 52% 0;
+  }
+  62% {
+    background-position: 52% 0;
+  }
+  90% {
+    background-position: 0% 0;
+  }
+  100% {
+    background-position: 0% 0;
+  }
+}
+
+/* Route stage transition */
+.page-stage {
+  animation: pageStageIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pageStageIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Infinite Horizontal Marquee Ticker */
+.marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.25rem;
+  animation: marqueeScroll 36s linear infinite;
+}
+
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Smooth Leftward Brand & Equipment Showcase Marquee */
+.brand-marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+}
+
+.brand-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: marqueeScroll 58s linear infinite;
+  will-change: transform;
+}
+
+.brand-marquee-viewport:hover .brand-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Viewport-Bottom-Locked Hero across ALL resolutions */
+.vip-hero-stage {
+  min-height: calc(100svh - var(--topbar-height) - var(--header-height));
+}
+
+@media (min-width: 768px) {
+  .vip-hero-stage {
+    height: calc(100svh - var(--topbar-height) - var(--header-height));
+    min-height: 540px;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Architectural Grid Overlay */
+.arch-grid-overlay {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Ambient Footer Aurora Orbs */
+@keyframes auroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -18px, 0) scale(1.08);
+  }
+}
+
+.aurora-orb {
+  animation: auroraDrift 16s ease-in-out infinite;
+}
+
+/* Rich HTML content styling */
+.rich-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--brand-ink);
+}
+.rich-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--brand-ink);
+}
+.rich-content p {
+  margin-bottom: 0.9rem;
+  line-height: 1.75;
+  color: #374151;
+}
+.rich-content ul,
+.rich-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.35rem;
+  color: #374151;
+}
+.rich-content ul {
+  list-style: disc;
+}
+.rich-content ol {
+  list-style: decimal;
+}
+.rich-content li {
+  margin-bottom: 0.35rem;
+  line-height: 1.65;
+}
+.rich-content blockquote {
+  border-left: 3px solid var(--brand-primary);
+  padding-left: 1rem;
+  margin: 1rem 0;
+  color: #4b5563;
+  font-style: italic;
+}
+.rich-content img {
+  border-radius: 12px;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+}
+
+/* Admin table horizontal scroll containment */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
