@@ -1,7 +1,6 @@
-import { GoogleGenAI } from "@google/genai";
 import { eq } from "drizzle-orm";
 import { db } from "@/db";
-import { products, services } from "@/db/schema";
+import { products } from "@/db/schema";
 
 export interface AdvisorRecommendation {
   id: number;
@@ -16,7 +15,7 @@ export interface AdvisorRecommendation {
 export interface AdvisorResponse {
   reply: string;
   interactionId: string | null;
-  mode: "gemini-helium" | "catalog-assistant";
+  mode: "catalog-assistant";
   recommendedProducts: AdvisorRecommendation[];
 }
 
@@ -68,10 +67,10 @@ export async function askMarineAdvisor(params: {
   message: string;
   previousInteractionId?: string | null;
 }): Promise<AdvisorResponse> {
-  const [allProducts, allServices] = await Promise.all([
-    db.select().from(products).where(eq(products.status, "active")),
-    db.select().from(services).where(eq(services.status, "active")),
-  ]);
+  const allProducts = await db
+    .select()
+    .from(products)
+    .where(eq(products.status, "active"));
 
   const ranked = allProducts
     .map((p) => ({ p, score: scoreProductMatch(params.message, p) }))
@@ -87,65 +86,11 @@ export async function askMarineAdvisor(params: {
     coverImage: p.coverImage || "/uploads/marinsis/2021/11/simradnssevo3s.webp",
   }));
 
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-
-  if (apiKey) {
-    try {
-      const client = new GoogleGenAI({ apiKey });
-      const catalogContext = ranked
-        .slice(0, 12)
-        .map(
-          ({ p }) =>
-            `- ${p.title} (Marka: ${p.brand}, Kategori: ${p.primaryCategory}, SKU: ${p.sku || "-"})`
-        )
-        .join("\n");
-      const serviceContext = allServices
-        .slice(0, 10)
-        .map((s) => `- ${s.title} (${s.pillarTitle})`)
-        .join("\n");
-
-      const systemInstruction = `Sen Marinsis (Bodrum / Muğla — 2000'den beri deniz elektroniği uzmanı) için çalışan kıdemli Marine Elektronik Mühendisi ve Danışmanısın.
-Görevin: Kullanıcının tekne tipine (motoryat, yelkenli, gulet, katamaran, sürat teknesi, ticari gemi), boyuna ve ihtiyacına göre Türkçe, net, güven veren ve teknik açıdan doğru sistem/ürün paketleri önermektir.
-Kurallar:
-- Fiyat verme; "Marinsis ekibimiz tekne keşfine göre size özel fiyatlandırma yapar, önerilen ürünleri Teklif Sepetine ekleyerek /teklif-al üzerinden hızla teklif alabilirsiniz" diye yönlendir.
-- Sadece Marinsis'in gerçek katalog ürünlerini ve hizmetlerini öner.
-- Kısa, madde işaretli, anlaşılır (en fazla 160 kelime) yanıt ver.
-
-Marinsis İlgili Ürün Kataloğu:
-${catalogContext}
-
-Marinsis Hizmet Alanları:
-${serviceContext}
-İletişim: +90 252 316 16 06 | info@marinsis.com | Bodrum / Muğla`;
-
-      const interaction = await client.interactions.create({
-        model: "gemini-helium",
-        input: params.message,
-        system_instruction: systemInstruction,
-        previous_interaction_id: params.previousInteractionId || undefined,
-        store: true,
-      });
-
-      const text =
-        interaction.output_text?.trim() ||
-        "Tekneniz için en uygun deniz elektroniği paketini aşağıda sizin için listeledim.";
-
-      return {
-        reply: text,
-        interactionId: interaction.id || null,
-        mode: "gemini-helium",
-        recommendedProducts: topMatched,
-      };
-    } catch (err) {
-      console.error("Gemini Interactions API error, falling back:", err);
-    }
-  }
-
-  // Smart catalog-backed fallback when GEMINI_API_KEY is not configured yet
   const lower = params.message.toLowerCase();
   let vesselHint = "tekneniz";
   if (lower.includes("yelken")) vesselHint = "yelkenliniz";
   else if (lower.includes("gulet")) vesselHint = "guletiniz";
+  else if (lower.includes("katamaran")) vesselHint = "katamaranınız";
   else if (lower.includes("motoryat") || lower.includes("yat")) vesselHint = "motoryatınız";
   else if (lower.includes("balık")) vesselHint = "balıkçı tekneniz";
 
@@ -153,7 +98,7 @@ ${serviceContext}
     .map((p) => `• **${p.title}** (${p.brand} · ${p.primaryCategory})`)
     .join("\n");
 
-  const reply = `Marinsis mühendislik kataloğumuza göre ${vesselHint} için öne çıkan sistem önerilerimiz:\n\n${bulletList}\n\nAşağıdaki kartlardan ürünleri tek tıkla **Teklif Sepetine** ekleyebilir veya Bodrum ekibimizden keşif ve özel fiyatlandırma için **Teklif Al** formuna geçebilirsiniz. (Not: Canlı Gemini Helium sohbeti için \`.env.local\` dosyasına \`GEMINI_API_KEY\` eklendiğinde yapay zeka motoru otomatik devreye girer.)`;
+  const reply = `Marinsis mühendislik kataloğumuza göre ${vesselHint} için öne çıkan sistem önerilerimiz:\n\n${bulletList}\n\nAşağıdaki kartlardan ürünleri tek tıkla **Teklif Sepetine** ekleyebilir veya Bodrum ekibimizden keşif ve özel fiyatlandırma için **Teklif Al** formuna geçebilirsiniz.`;
 
   return {
     reply,

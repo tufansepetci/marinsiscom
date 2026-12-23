@@ -47,7 +47,7 @@ export function MarineAIAdvisor() {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: "assistant",
-      text: "Merhaba! Ben Marinsis AI Deniz Elektroniği Danışmanı (Gemini Helium destekli). Teknenizin tipini, boyunu ve ihtiyacınızı yazın; kataloğumuzdan size özel sistem paketi önereyim.",
+      text: "Merhaba! Ben Marinsis Deniz Elektroniği Danışmanı. Teknenizin tipini, boyunu ve ihtiyacınızı yazın; kataloğumuzdan size özel sistem paketi önereyim.",
     },
   ]);
 
@@ -148,9 +148,9 @@ export function MarineAIAdvisor() {
               </span>
               <div>
                 <div className="flex items-center gap-1.5 text-xs font-extrabold">
-                  Marinsis AI Danışman
+                  Marinsis Danışman
                   <span className="rounded-full bg-[var(--brand-accent)]/20 px-2 py-0.5 text-[10px] font-bold text-[var(--brand-accent)]">
-                    Gemini
+                    Uzman
                   </span>
                 </div>
                 <div className="text-[11px] text-white/60">
@@ -184,7 +184,15 @@ export function MarineAIAdvisor() {
                       : "border border-white/10 bg-white/[0.06] text-white/90"
                   }`}
                 >
-                  {m.text}
+                  {m.text.split(/(\*\*.*?\*\*)/g).map((part, pIdx) =>
+                    part.startsWith("**") && part.endsWith("**") ? (
+                      <strong key={pIdx} className="font-bold text-white">
+                        {part.slice(2, -2)}
+                      </strong>
+                    ) : (
+                      <React.Fragment key={pIdx}>{part}</React.Fragment>
+                    )
+                  )}
                 </div>
 
                 {m.products && m.products.length > 0 ? (

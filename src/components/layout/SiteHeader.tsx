@@ -18,6 +18,7 @@ import {
   MessageCircle,
   Sparkles,
   LayoutDashboard,
+  Home,
 } from "lucide-react";
 import type { SiteSettingsData } from "@/lib/settings-types";
 import type { SessionPayload } from "@/lib/auth";
@@ -335,30 +336,34 @@ export function SiteHeader({
             />
           </Link>
 
-          {/* Desktop Single-Row Navigation + Magnetic Liquid Glider Pill */}
-          <nav className="hidden xl:flex items-center" aria-label="Ana Menü">
+          {/* Desktop Open Architectural Navigation + Bright Red Bottom Luminous Glow Beam */}
+          <nav className="hidden xl:flex h-full items-stretch" aria-label="Ana Menü">
             <ul
               ref={navListRef}
-              className="relative flex flex-nowrap items-center gap-0.5 rounded-full bg-slate-100/75 p-1 border border-slate-200/70"
+              onMouseLeave={() => {
+                if (!activeMega) setHoveredNavKey(null);
+              }}
+              className="relative flex h-full flex-nowrap items-stretch gap-1"
             >
               <span
                 aria-hidden="true"
-                className="nav-glider"
+                className={`nav-glider-beam ${hoveredNavKey || activeMega ? "is-hovered" : ""}`}
                 style={{
-                  left: glider.left,
-                  width: glider.width,
+                  left: glider.left + 6,
+                  width: Math.max(0, glider.width - 12),
                   opacity: glider.opacity,
                 }}
               />
               {navItems.map((item) => {
-                const isActive = routeNavKey === item.key || activeMega === item.mega;
+                const isHighlighted = activeGliderKey === item.key;
+                const isRouteActive = routeNavKey === item.key;
                 return (
                   <li
                     key={item.key}
                     ref={(el) => {
                       navItemRefs.current[item.key] = el;
                     }}
-                    className="relative z-10"
+                    className="relative z-10 flex items-stretch"
                     onMouseEnter={() => {
                       setHoveredNavKey(item.key);
                       if (item.mega) openMega(item.mega);
@@ -367,17 +372,22 @@ export function SiteHeader({
                   >
                     <Link
                       href={item.href}
-                      className={`inline-flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-2 text-[12.5px] font-semibold transition-colors ${
-                        isActive
+                      className={`group inline-flex h-full items-center gap-1.5 whitespace-nowrap px-3 text-[13px] font-semibold tracking-[-0.01em] transition-colors duration-200 ${
+                        isHighlighted
                           ? "text-[var(--brand-primary)]"
-                          : "text-slate-700 hover:text-slate-950"
+                          : isRouteActive
+                          ? "text-[var(--brand-primary)]/85"
+                          : "text-slate-700 hover:text-[var(--brand-primary)]"
                       }`}
                     >
+                      {item.key === "home" ? (
+                        <Home className="h-3.5 w-3.5 shrink-0 opacity-85" />
+                      ) : null}
                       <span>{item.label}</span>
                       {item.mega ? (
                         <ChevronDown
-                          className={`h-3.5 w-3.5 transition-transform ${
-                            activeMega === item.mega ? "rotate-180" : ""
+                          className={`h-3.5 w-3.5 opacity-70 transition-transform duration-200 ${
+                            activeMega === item.mega ? "rotate-180 opacity-100" : ""
                           }`}
                         />
                       ) : null}
