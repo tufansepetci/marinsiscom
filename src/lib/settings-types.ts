@@ -86,7 +86,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-yat-otomasyon",
       badge: "AKILLI YAT OTOMASYONU · CONTROL4 & CRESTRON",
-      title: "Tek Dokunuşla Işık, Perde, Klima ve Medya Kontrolü",
+      title: "Tek Dokunuşla Akıllı Yat Otomasyonu",
       subtitle:
         "Control4 CORE-5 ve Crestron CP4N ile motoryat ve süperyatınızın tüm aydınlatma, motorlu perde, panjur, iklimlendirme ve eğlence senaryoları tek ekranda.",
       image: "/uploads/marinsis/hero/hero-02-yat-otomasyon.jpg",
@@ -101,7 +101,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-zayif-akim",
       badge: "TEKNE ZAYIF AKIM & NMEA 2000 MÜHENDİSLİĞİ",
-      title: "Sıfırdan Marin Standartlı Zayıf Akım & Ağ Altyapısı",
+      title: "Marin Standartlı Zayıf Akım & Ağ Altyapısı",
       subtitle:
         "BilCELL × Marinsis 25+ yıllık tecrübesiyle etiketli marin kablolama, NMEA 2000 omurga, fiber optik data rack ve Victron enerji izleme mimarisi.",
       image: "/uploads/marinsis/hero/hero-03-zayif-akim-nmea.jpg",
@@ -131,7 +131,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-seyir-kopruustu",
       badge: "SEYİR & CAM KÖPRÜÜSTÜ · SIMRAD & AXIOM",
-      title: "Gece ve Açık Denizde Tam Hakimiyet: Cam Köprüüstü",
+      title: "Gece ve Açık Denizde Cam Köprüüstü",
       subtitle:
         "Simrad NSO/NSS evo3S, Raymarine Axiom 2 Pro, HALO radar ve otopilot sistemleriyle Ferretti, Azimut ve motoryatlarda üst düzey seyir güvenliği.",
       image: "/uploads/marinsis/hero/hero-05-seyir-kopruustu.jpg",
@@ -146,7 +146,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-yelken-bg",
       badge: "YELKEN ELEKTRONİĞİ · B&G ZEUS³S & H5000",
-      title: "Beneteau, Dufour & Lagoon İçin B&G Yelken Zekâsı",
+      title: "Yelkenliler İçin B&G Seyir Zekâsı",
       subtitle:
         "Hassas rüzgar sensörleri, yarış ve gezi otopilotları, çift dümen ekranları ve deniz testi kalibrasyonuyla rüzgârı en verimli rotaya çevirin.",
       image: "/uploads/marinsis/hero/hero-06-yelken-bg.jpg",
@@ -176,7 +176,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-alarm-yangin",
       badge: "TEKNE ALARMI, SİNTİNE & YANGIN ALGILAMA",
-      title: "Tekneniz Marinadayken Bile 7/24 Cebinizde Güvende",
+      title: "Tekneniz 7/24 Cebinizde Tam Güvende",
       subtitle:
         "Çift SIM 4G yedekli Ajax akıllı tekne alarmı, sintine su yükselmesi, sahil elektrik kesintisi ve makine dairesi yangın algılama anında telefonunuzda.",
       image: "/uploads/marinsis/hero/hero-08-alarm-yangin.jpg",
@@ -191,7 +191,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-starlink-net",
       badge: "DENİZDE KESİNTİSİZ İNTERNET · STARLINK & 5G",
-      title: "Ege Koylarında ve Açık Denizde Kopmayan Fiber Hızı",
+      title: "Ege Koylarında Kopmayan Fiber Hızı",
       subtitle:
         "Starlink Maritime düz uydu anteni, Peplink MAX BR2 Pro 5G Dual-WAN router ve misafir/mürettebat izole Wi-Fi 6 ağı ile teknenizde kesintisiz bağlantı.",
       image: "/uploads/marinsis/hero/hero-09-starlink-internet.jpg",
@@ -206,7 +206,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-hifi-salon",
       badge: "ODYOFİL SALON HI-FI · MARANTZ · YAMAHA · DALI",
-      title: "Yat Salonunuzda Referans Sınıfı Hi-Fi & Ev Sineması",
+      title: "Yat Salonunuzda Referans Hi-Fi Sinema",
       subtitle:
         "Marantz CINEMA, Denon AVR-X, Yamaha MusicCast çok odalı rack amfiler ve DALI Phantom gömme hoparlörlerle titreşimsiz, sıcak ve kristal netliğinde ses.",
       image: "/uploads/marinsis/hero/hero-10-hifi-yamaha-marantz.jpg",
@@ -221,7 +221,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-balikcilik-sonar",
       badge: "BALIKÇILIK & 3D SONAR · LOWRANCE & AIRMAR",
-      title: "Derin Suları 3D Netliğinde Okuyan Profesyonel Sonar",
+      title: "Derin Suları Okuyan 3D Balık Sonarı",
       subtitle:
         "Lowrance HDS PRO, ActiveTarget 2 canlı sonar ve Airmar CHIRP karina altı transducer montajıyla sportif balıkçılıkta hedefi milimetrik görün.",
       image: "/uploads/marinsis/hero/hero-11-balikcilik-sonar.jpg",
@@ -236,7 +236,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
     {
       id: "slide-ege-marina-refit",
       badge: "MARİNSİS × BİLCELL · 7/24 EGE MARİNA & REFİT",
-      title: "Yalıkavak, Bodrum, Turunç & Göcek'te 7/24 Yanınızdayız",
+      title: "18 Marinada 7/24 VIP Teknik Servis",
       subtitle:
         "70m M/Y JOY ve 44m Almasarrah referanslarıyla yat sahipleri, kaptanlar, miçolar ve konsiyerj firmalarına 18 marinada aynı gün mobil mühendislik desteği.",
       image: "/uploads/marinsis/hero/hero-12-superyat-refit-servis.jpg",

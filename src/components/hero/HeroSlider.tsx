@@ -21,12 +21,12 @@ const HeroSceneFX = dynamic(
 
 const QUICK_PILLS = [
   { label: "Marine Ses", href: "/hizmetlerimiz/ses-sistemleri" },
-  { label: "Yat Otomasyonu", href: "/hizmetlerimiz/otomasyon-sistemleri" },
+  { label: "Otomasyon", href: "/hizmetlerimiz/otomasyon-sistemleri" },
   { label: "Seyir & Radar", href: "/hizmetlerimiz/seyir-sistemleri" },
-  { label: "FLIR & Axis Kamera", href: "/hizmetlerimiz/yangin-kamera-ve-alarm-sistemleri" },
+  { label: "FLIR & Axis", href: "/hizmetlerimiz/yangin-kamera-ve-alarm-sistemleri" },
   { label: "Starlink & Data", href: "/urunler?category=Deniz%20%C4%B0nterneti%20%26%20Uydu" },
   { label: "18 Yat Markası", href: "/yat-markalari" },
-  { label: "Kaptan & Konsiyerj", href: "/kaptan-ve-konsiyerj" },
+  { label: "Kaptan & Ekip", href: "/kaptan-ve-konsiyerj" },
 ];
 
 const TICKER_HIGHLIGHTS = [
@@ -92,15 +92,15 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      {/* Background Slides: Right-Composed Product Hero + Single Active WebGL Context */}
+      {/* Background Slides: Ultra-Smooth 1450ms Cross-Dissolve + Subtle Ken Burns Drift */}
       <div className="pointer-events-none absolute inset-0 z-0">
         {safeSlides.map((slide, idx) => {
           const isCurrent = idx === activeIdx;
           return (
             <div
               key={slide.id}
-              className={`absolute inset-0 transition-opacity duration-700 ${
-                isCurrent ? "opacity-100" : "opacity-0"
+              className={`absolute inset-0 transition-all duration-[1450ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                isCurrent ? "opacity-100 scale-100" : "opacity-0 scale-[1.035]"
               }`}
             >
               <img
@@ -123,18 +123,35 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
               "linear-gradient(94deg, rgba(6,10,18,0.96) 0%, rgba(6,10,18,0.85) 36%, rgba(6,10,18,0.36) 55%, rgba(6,10,18,0.08) 76%, rgba(6,10,18,0.03) 100%)",
           }}
         />
+        {/* Volumetric Luxury Ambient Light Beam across Left Editorial Stage */}
+        <div className="hero-ambient-beam absolute inset-y-0 left-0 w-[56%] mix-blend-screen" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#060A12] via-[#060A12]/20 to-black/20" />
         <div className="arch-grid-overlay absolute inset-0 opacity-35" />
       </div>
 
-      {/* Main Split Editorial Stage: ALL controls strictly on LEFT so right hero product is 100% unobstructed */}
+      {/* Main Split Editorial Stage: Seamless Cross-Dissolve Text strictly on LEFT */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-center px-4 sm:px-6 lg:px-10 py-4 sm:py-5">
-        <div className="w-full lg:max-w-[48%] space-y-4">
-          {/* Top Row: Eyebrow Badge + Compact Left Slide Counter & Arrows */}
+        <div className="w-full lg:max-w-[49%] space-y-4">
+          {/* Top Row: Smooth Cross-Dissolving Badge + Static Slide Counter & Arrows */}
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/45 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-white backdrop-blur-md">
-              <span className="h-2 w-2 rounded-full bg-[var(--brand-primary)] animate-pulse" />
-              <span>{activeSlide.badge}</span>
+            <div className="grid items-center">
+              {safeSlides.map((slide, idx) => {
+                const isCurrent = idx === activeIdx;
+                return (
+                  <div
+                    key={slide.id}
+                    className={`[grid-area:1/1] inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/45 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-white backdrop-blur-md transition-all duration-[950ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                      isCurrent
+                        ? "opacity-100 blur-0 translate-y-0"
+                        : "opacity-0 blur-[4px] translate-y-0.5 pointer-events-none select-none"
+                    }`}
+                    aria-hidden={!isCurrent}
+                  >
+                    <span className="h-2 w-2 shrink-0 rounded-full bg-[var(--brand-primary)] animate-pulse" />
+                    <span className="truncate">{slide.badge}</span>
+                  </div>
+                );
+              })}
             </div>
 
             <div className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/50 px-2.5 py-1 backdrop-blur-xl">
@@ -160,36 +177,57 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
             </div>
           </div>
 
-          <h1
-            className="hero-headline-sweep font-extrabold tracking-tight"
-            style={{
-              fontSize: "clamp(1.65rem, 3.1vw, 3.05rem)",
-              lineHeight: 1.08,
-            }}
-          >
-            {activeSlide.title}
-          </h1>
+          {/* Silky-Smooth Cross-Dissolving Headline + Subtitle + CTAs (Zero Layout Shift) */}
+          <div className="grid">
+            {safeSlides.map((slide, idx) => {
+              const isCurrent = idx === activeIdx;
+              const HeadingTag = isCurrent ? "h1" : "div";
+              return (
+                <div
+                  key={slide.id}
+                  aria-hidden={!isCurrent}
+                  className={`[grid-area:1/1] space-y-3.5 transition-all duration-[1050ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                    isCurrent
+                      ? "opacity-100 blur-0 translate-y-0 pointer-events-auto"
+                      : "opacity-0 blur-[6px] translate-y-1.5 pointer-events-none select-none"
+                  }`}
+                >
+                  <HeadingTag
+                    className="hero-headline-sweep font-extrabold tracking-tight"
+                    style={{
+                      fontSize: "clamp(1.6rem, 2.75vw, 2.72rem)",
+                      lineHeight: 1.1,
+                      textWrap: "balance",
+                    }}
+                  >
+                    {slide.title}
+                  </HeadingTag>
 
-          <p className="max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-white/85">
-            {activeSlide.subtitle}
-          </p>
+                  <p className="max-w-xl text-xs sm:text-sm lg:text-[14.5px] leading-relaxed text-white/85">
+                    {slide.subtitle}
+                  </p>
 
-          {/* Primary + Secondary CTAs */}
-          <div className="flex flex-wrap items-center gap-3 pt-0.5">
-            <Link
-              href={activeSlide.ctaHref || "/teklif-al"}
-              className="vip-pill-btn btn-shine bg-[var(--brand-primary)] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(237,43,46,0.42)]"
-            >
-              <span>{activeSlide.ctaLabel || "Özel Teklif Al"}</span>
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href={activeSlide.secondaryHref || "/urunler"}
-              className="vip-pill-btn border border-white/25 bg-black/35 px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white backdrop-blur-md hover:bg-white/15"
-            >
-              <Compass className="h-4 w-4 text-[var(--brand-accent)]" />
-              <span>{activeSlide.secondaryLabel || "Ürün Kataloğu"}</span>
-            </Link>
+                  <div className="flex flex-wrap items-center gap-3 pt-1">
+                    <Link
+                      href={slide.ctaHref || "/teklif-al"}
+                      tabIndex={isCurrent ? 0 : -1}
+                      className="vip-pill-btn btn-shine bg-[var(--brand-primary)] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(237,43,46,0.42)]"
+                    >
+                      <span>{slide.ctaLabel || "Özel Teklif Al"}</span>
+                      <ArrowRight className="h-4 w-4" />
+                    </Link>
+                    <Link
+                      href={slide.secondaryHref || "/urunler"}
+                      tabIndex={isCurrent ? 0 : -1}
+                      className="vip-pill-btn border border-white/25 bg-black/35 px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white backdrop-blur-md hover:bg-white/15"
+                    >
+                      <Compass className="h-4 w-4 text-[var(--brand-accent)]" />
+                      <span>{slide.secondaryLabel || "Ürün Kataloğu"}</span>
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
           {/* Redesigned Compact Architectural Quick-Explore Bento Box (strictly inside LEFT column, never touches right visual) */}

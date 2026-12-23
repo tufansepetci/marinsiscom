@@ -95,49 +95,83 @@
   transform: translateX(130%) skewX(-18deg);
 }
 
-/* Hero Headline Slow VIP Alternating Logo Sweep (Marinsis Red + Sleek Obsidian Black) */
+/* Hero Headline Cinematic VIP Light Show (Marinsis Crimson Glow + Liquid Platinum + Obsidian Chrome + Marine Cyan Glint) */
 .hero-headline-sweep {
   background: linear-gradient(
-    112deg,
+    110deg,
     #ffffff 0%,
-    #ffffff 16%,
-    color-mix(in srgb, var(--brand-primary) 52%, #ffffff) 20%,
-    color-mix(in srgb, var(--brand-primary) 86%, #ffffff) 23%,
-    color-mix(in srgb, var(--brand-primary) 45%, #ffffff) 26%,
-    #ffffff 31%,
+    #ffffff 14%,
+    #ffd6d7 18%,
+    #ff3b3f 21.5%,
+    #ffffff 24.5%,
+    #ed2b2e 27.5%,
+    #ffffff 32%,
+    #ffffff 54%,
+    #bfe8ff 57.5%,
+    #38bdf8 60%,
     #ffffff 63%,
-    #c9cfd8 67%,
-    #252932 70.5%,
-    #c9cfd8 74%,
-    #ffffff 79%,
+    #ffffff 74%,
+    #b7c2d4 77.5%,
+    #19202c 81%,
+    #d6deea 84.5%,
+    #ffffff 89%,
     #ffffff 100%
   );
-  background-size: 420% 100%;
+  background-size: 460% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 2px 14px rgba(0, 0, 0, 0.35));
-  animation: heroSweep 14s ease-in-out infinite;
+  animation: heroSweep 11s ease-in-out infinite, heroGlowPulse 11s ease-in-out infinite;
+  will-change: background-position, filter;
 }
 
 @keyframes heroSweep {
   0% {
     background-position: 100% 0;
   }
-  18% {
-    background-position: 100% 0;
-  }
-  44% {
-    background-position: 52% 0;
-  }
-  62% {
-    background-position: 52% 0;
-  }
-  90% {
-    background-position: 0% 0;
-  }
   100% {
     background-position: 0% 0;
+  }
+}
+
+@keyframes heroGlowPulse {
+  0%, 100% {
+    filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 18px rgba(237, 43, 46, 0.14));
+  }
+  26% {
+    filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 28px rgba(237, 43, 46, 0.48));
+  }
+  58% {
+    filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 26px rgba(14, 165, 233, 0.42));
+  }
+  82% {
+    filter: drop-shadow(0 4px 22px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 14px rgba(255, 255, 255, 0.18));
+  }
+}
+
+/* Volumetric Ambient Luxury Light Beam on Left Hero Stage */
+.hero-ambient-beam {
+  background: linear-gradient(
+    115deg,
+    transparent 15%,
+    rgba(237, 43, 46, 0.16) 36%,
+    rgba(255, 255, 255, 0.08) 48%,
+    rgba(14, 165, 233, 0.14) 60%,
+    transparent 82%
+  );
+  background-size: 260% 260%;
+  animation: heroBeamGlide 13s ease-in-out infinite;
+  will-change: background-position, opacity;
+}
+
+@keyframes heroBeamGlide {
+  0%, 100% {
+    background-position: 100% 50%;
+    opacity: 0.42;
+  }
+  50% {
+    background-position: 0% 50%;
+    opacity: 0.78;
   }
 }
 
