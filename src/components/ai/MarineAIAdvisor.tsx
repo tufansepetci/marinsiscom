@@ -117,12 +117,12 @@ export function MarineAIAdvisor() {
 
   return (
     <>
-      {/* Single Clean Floating Concierge Trigger (Clear of Hero Bottom Dock) */}
+      {/* Single Clean Floating Concierge Trigger (Left-Anchored so Right Hero Visual Stays Unobstructed) */}
       {!open ? (
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-[92px] sm:bottom-[96px] right-5 z-[65] inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2.5 text-xs font-bold text-white shadow-[0_12px_32px_rgba(11,17,26,0.45)] backdrop-blur-xl transition hover:-translate-y-0.5"
+          className="fixed bottom-[98px] sm:bottom-[104px] left-5 z-[65] inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2.5 text-xs font-bold text-white shadow-[0_12px_32px_rgba(11,17,26,0.45)] backdrop-blur-xl transition hover:-translate-y-0.5"
           style={{
             background:
               "linear-gradient(135deg, var(--brand-dark) 0%, color-mix(in srgb, var(--brand-primary) 82%, var(--brand-dark)) 100%)",
@@ -136,7 +136,7 @@ export function MarineAIAdvisor() {
       ) : null}
 
       {open ? (
-        <div className="fixed bottom-4 right-4 z-[88] flex h-[min(600px,82vh)] w-[min(410px,calc(100vw-2rem))] flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#0D1420]/96 text-white shadow-2xl backdrop-blur-2xl">
+        <div className="fixed bottom-4 left-4 z-[88] flex h-[min(600px,82vh)] w-[min(410px,calc(100vw-2rem))] flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#0D1420]/96 text-white shadow-2xl backdrop-blur-2xl">
           {/* Header */}
           <div className="flex items-center justify-between border-b border-white/10 px-4 py-3.5">
             <div className="flex items-center gap-2.5">

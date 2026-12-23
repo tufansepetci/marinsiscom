@@ -127,99 +127,102 @@ export function HeroSlider({ slides }: { slides: HeroSlide[] }) {
         <div className="arch-grid-overlay absolute inset-0 opacity-35" />
       </div>
 
-      {/* Main Split Editorial Stage (Text strictly on LEFT so right hero product is NEVER covered) */}
+      {/* Main Split Editorial Stage: ALL controls strictly on LEFT so right hero product is 100% unobstructed */}
       <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col justify-center px-4 sm:px-6 lg:px-10 py-4 sm:py-5">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
-          {/* Left Typography Zone (max 52% on desktop) */}
-          <div className="w-full lg:max-w-[52%]">
+        <div className="w-full lg:max-w-[48%] space-y-4">
+          {/* Top Row: Eyebrow Badge + Compact Left Slide Counter & Arrows */}
+          <div className="flex flex-wrap items-center gap-2.5">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/45 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-white backdrop-blur-md">
               <span className="h-2 w-2 rounded-full bg-[var(--brand-primary)] animate-pulse" />
               <span>{activeSlide.badge}</span>
             </div>
 
-            <h1
-              className="hero-headline-sweep mt-3 font-extrabold tracking-tight"
-              style={{
-                fontSize: "clamp(1.65rem, 3.2vw, 3.15rem)",
-                lineHeight: 1.08,
-              }}
-            >
-              {activeSlide.title}
-            </h1>
-
-            <p className="mt-3 max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-white/85">
-              {activeSlide.subtitle}
-            </p>
-
-            {/* Primary + Secondary CTAs */}
-            <div className="mt-5 flex flex-wrap items-center gap-3">
-              <Link
-                href={activeSlide.ctaHref || "/teklif-al"}
-                className="vip-pill-btn btn-shine bg-[var(--brand-primary)] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(237,43,46,0.42)]"
-              >
-                <span>{activeSlide.ctaLabel || "Özel Teklif Al"}</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href={activeSlide.secondaryHref || "/urunler"}
-                className="vip-pill-btn border border-white/25 bg-black/35 px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white backdrop-blur-md hover:bg-white/15"
-              >
-                <Compass className="h-4 w-4 text-[var(--brand-accent)]" />
-                <span>{activeSlide.secondaryLabel || "Ürün Kataloğu"}</span>
-              </Link>
-            </div>
-          </div>
-
-          {/* Right Bottom Subtle Floating Spec & Slide Counter Pill (never blocks right product) */}
-          <div className="hidden lg:flex items-center gap-2.5 self-end rounded-full border border-white/15 bg-black/50 px-3.5 py-2 backdrop-blur-xl shadow-2xl">
-            <div className="pr-1">
-              <div className="text-[10px] font-extrabold uppercase tracking-widest text-[var(--brand-accent)]">
-                {activeSlide.shortLabel}
-              </div>
-              <div className="text-[11px] font-semibold text-white/90">
-                {activeSlide.tag}
-              </div>
-            </div>
-            <div className="h-6 w-px bg-white/15" />
-            <span className="font-mono text-xs font-bold text-white/85 px-1">
-              {formattedIdx} <span className="text-white/40">/</span> {formattedTotal}
-            </span>
-            <div className="flex items-center gap-1">
+            <div className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/50 px-2.5 py-1 backdrop-blur-xl">
+              <span className="font-mono text-[11px] font-bold text-white/90 px-1">
+                {formattedIdx} <span className="text-white/40">/</span> {formattedTotal}
+              </span>
               <button
                 type="button"
                 onClick={goPrev}
                 aria-label="Önceki Slayt"
-                className="flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)] transition"
+                className="flex h-6 w-6 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)] transition"
               >
-                <ChevronLeft className="h-4 w-4" />
+                <ChevronLeft className="h-3.5 w-3.5" />
               </button>
               <button
                 type="button"
                 onClick={goNext}
                 aria-label="Sonraki Slayt"
-                className="flex h-7 w-7 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)] transition"
+                className="flex h-6 w-6 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)] transition"
               >
-                <ChevronRight className="h-4 w-4" />
+                <ChevronRight className="h-3.5 w-3.5" />
               </button>
             </div>
           </div>
-        </div>
 
-        {/* Single-Row Hızlı Keşfet Pills */}
-        <div className="mt-5 flex w-full max-w-5xl items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
-          <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-white/60 pr-1">
-            <Sparkles className="h-3.5 w-3.5 text-[var(--brand-primary)]" />
-            Hızlı Keşfet:
-          </span>
-          {QUICK_PILLS.map((pill) => (
+          <h1
+            className="hero-headline-sweep font-extrabold tracking-tight"
+            style={{
+              fontSize: "clamp(1.65rem, 3.1vw, 3.05rem)",
+              lineHeight: 1.08,
+            }}
+          >
+            {activeSlide.title}
+          </h1>
+
+          <p className="max-w-xl text-xs sm:text-sm lg:text-[15px] leading-relaxed text-white/85">
+            {activeSlide.subtitle}
+          </p>
+
+          {/* Primary + Secondary CTAs */}
+          <div className="flex flex-wrap items-center gap-3 pt-0.5">
             <Link
-              key={pill.label}
-              href={pill.href}
-              className="shrink-0 whitespace-nowrap rounded-full border border-white/15 bg-black/40 px-3 py-1 text-[11px] sm:text-[12px] font-semibold text-white/90 backdrop-blur-md transition hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)]/25 hover:text-white"
+              href={activeSlide.ctaHref || "/teklif-al"}
+              className="vip-pill-btn btn-shine bg-[var(--brand-primary)] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(237,43,46,0.42)]"
             >
-              {pill.label}
+              <span>{activeSlide.ctaLabel || "Özel Teklif Al"}</span>
+              <ArrowRight className="h-4 w-4" />
             </Link>
-          ))}
+            <Link
+              href={activeSlide.secondaryHref || "/urunler"}
+              className="vip-pill-btn border border-white/25 bg-black/35 px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-bold text-white backdrop-blur-md hover:bg-white/15"
+            >
+              <Compass className="h-4 w-4 text-[var(--brand-accent)]" />
+              <span>{activeSlide.secondaryLabel || "Ürün Kataloğu"}</span>
+            </Link>
+          </div>
+
+          {/* Redesigned Compact Architectural Quick-Explore Bento Box (strictly inside LEFT column, never touches right visual) */}
+          <div className="mt-2 max-w-[540px] rounded-2xl border border-white/12 bg-black/48 p-3 backdrop-blur-xl shadow-[0_14px_36px_rgba(0,0,0,0.45)]">
+            <div className="mb-2 flex items-center justify-between gap-2 border-b border-white/10 pb-1.5">
+              <span className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-widest text-white/75">
+                <Sparkles className="h-3 w-3 text-[var(--brand-primary)]" />
+                Hızlı Keşfet
+              </span>
+              <span className="text-[10px] font-semibold text-[var(--brand-accent)]">
+                {activeSlide.shortLabel} · {activeSlide.tag}
+              </span>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
+              {QUICK_PILLS.map((pill) => (
+                <Link
+                  key={pill.label}
+                  href={pill.href}
+                  className="group flex items-center justify-between gap-1 rounded-lg border border-white/10 bg-white/[0.045] px-2.5 py-1.5 text-[11px] font-semibold text-white/85 transition hover:border-[var(--brand-primary)] hover:bg-[var(--brand-primary)]/20 hover:text-white"
+                >
+                  <span className="truncate">{pill.label}</span>
+                  <ArrowRight className="h-2.5 w-2.5 shrink-0 text-white/40 transition group-hover:translate-x-0.5 group-hover:text-[var(--brand-primary)]" />
+                </Link>
+              ))}
+              <Link
+                href="/marinalar"
+                className="group flex items-center justify-between gap-1 rounded-lg border border-[var(--brand-accent)]/30 bg-[var(--brand-accent)]/12 px-2.5 py-1.5 text-[11px] font-bold text-white transition hover:border-[var(--brand-accent)] hover:bg-[var(--brand-accent)]/25"
+              >
+                <span className="truncate">18 Marina</span>
+                <ArrowRight className="h-2.5 w-2.5 shrink-0 text-[var(--brand-accent)] transition group-hover:translate-x-0.5" />
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
 
